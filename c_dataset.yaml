@@ -1,0 +1,11 @@
+path: C:/Users/User/Desktop/Final_task/dataset  
+train: images/combined_dataset
+val: images/val  
+
+
+names:
+  0: tugger
+  1: cabinet 
+  2: trolley 
+  3: box 
+  4: forklift

@@ -1,0 +1,17 @@
+import os
+import glob
+
+# Path to your training runs
+train_path = "C:/Users/User/Desktop/Final_task/yolov5/runs/train/"
+
+# Find all best.pt files
+model_paths = glob.glob(os.path.join(train_path, "*/weights/best.pt"))
+
+print(f"Found {len(model_paths)} models:")
+for i, path in enumerate(model_paths, 1):
+    print(f"{i}. {path}")
+
+# You can also check manually by going to your file explorer:
+# C:/Users/User/Desktop/Final_task/yolov5/runs/train/
+# Look for folders like exp, exp2, exp3, etc.
+# Each should have a weights/best.pt file
