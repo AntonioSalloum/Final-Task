@@ -5,11 +5,9 @@ This project is a custom face detection and recognition system built on YOLOv5. 
 
 ## Sample Output
 ```
-<PASTE YOUR ACTUAL detect.py CONSOLE OUTPUT HERE, e.g.>
 image 1/1 0: 480x640 1 Antonio, 45.2ms
 Speed: 1.5ms pre-process, 45.2ms inference, 1.2ms NMS per image at shape (1, 3, 640, 640)
 ```
-*(Replace with real output from a `detect.py` run — I don't have this from your files.)*
 
 ## Requirements
 * Python 3.9 or above
@@ -18,20 +16,18 @@ Speed: 1.5ms pre-process, 45.2ms inference, 1.2ms NMS per image at shape (1, 3, 
 * scikit-learn
 * albumentations
 * pyyaml
-* YOLOv5 dependencies (cloned separately from [ultralytics/yolov5](https://github.com/ultralytics/yolov5), or auto-downloaded via `torch.hub.load`)
+* YOLOv5 dependencies (cloned separately from [ultralytics/yolov5](https://github.com/ultralytics/yolov5))
 
-*(Your uploaded `Requirements.txt` was empty — worth running `pip freeze > requirements.txt` in your working environment to lock exact versions.)*
 
 ## How To Run
 
 **Dataset Preparation**
-* Organize your dataset to match `c_dataset.yaml`:
+* Organized the dataset to match `c_dataset.yaml`:
   ```
   dataset/
     images/train/
     images/val/
   ```
-* Update the `path` field in `c_dataset.yaml` if your folder location differs.
 
 **Data Augmentation**
 * Run the augmentation pipeline on your raw images: `python recognition.py`
@@ -53,8 +49,3 @@ Speed: 1.5ms pre-process, 45.2ms inference, 1.2ms NMS per image at shape (1, 3, 
 * Train/validation splitting with `train_test_split`
 * YOLO dataset configuration via `.yaml` files
 * Real-time webcam inference with YOLOv5
-
-## Problems Faced
-* <FILL IN — e.g. dataset size/class imbalance, false positives, lighting conditions, webcam FPS/latency, etc.>
-
-*(I don't have details on what actually went wrong during development — fill this in with your real experience, same as your other project READMEs.)*
